@@ -10,6 +10,7 @@ export default function About() {
         5: "JavaScript",
         6: "jQuery ",
         7: "AJAX",
+        8: "Python",
     };
 
     const frameworkLabels = {
