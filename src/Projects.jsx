@@ -15,6 +15,7 @@ export default function Projects() {
         chartApi: import.meta.env.VITE_URL_CHART_API_APP,
         ecommerceWeb: import.meta.env.VITE_URL_ECOMMERCE_WEB,
         patientManagement: import.meta.env.VITE_URL_PATIENT_MANAGEMENT_APP,
+        efile: import.meta.env.VITE_URL_EFILE_APP,
     };
 
     const projectList = [
@@ -113,6 +114,26 @@ export default function Projects() {
                 </>
             ),
             content: "A landing page for porfolio. Builded using React and Tailwind."
+        },
+        {
+            url: projectUrls.efile,
+            title: "e-File Management System with AI Assist",
+            image: "/e-File system.png",
+            badges: (
+                <>
+                    <div className="rounded-md px-2 py-1 text-xs font-semibold bg-lime-400 text-lime-900">FastAPI</div>
+                    <div className="rounded-md px-2 py-1 text-xs font-semibold bg-rose-400 text-rose-900">React</div>
+                    <div className="rounded-md px-2 py-1 text-xs font-semibold bg-fuchsia-400 text-fuchsia-900">TailwindCSS</div>
+                    <div className="rounded-md px-2 py-1 text-xs font-semibold bg-sky-400 text-sky-900">MySQL</div>
+                </>
+            ),
+            content: 
+            <>
+                A full-stack web-based file management and tracking system using FastAPI for backend services and React.js with TailwindCSS for the frontend, 
+                with token-based as authentication. 
+                <br/>Leveraged AI-assisted development tools to accelerate implementation, improve development efficiency, 
+                and debugging and code refinement in Linux (WSL)."
+            </>
         },
     ];
 

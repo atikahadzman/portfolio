@@ -11,6 +11,7 @@ const ScreenshotProjects = () => {
         chartApi: import.meta.env.VITE_URL_CHART_API_APP,
         ecommerceWeb: import.meta.env.VITE_URL_ECOMMERCE_WEB,
         patientManagement: import.meta.env.VITE_URL_PATIENT_MANAGEMENT_APP,
+        efile: import.meta.env.VITE_URL_VITE_URL_EFILE_APP,
     };
 
     const projectList = [
@@ -49,6 +50,12 @@ const ScreenshotProjects = () => {
             url: projectUrls.portfolio,
             title: "Portfolio App",
             image: "/portfolio.PNG",
+        },
+        {
+            id: 7,
+            url: projectUrls.efile,
+            title: "e-File Tracking System",
+            image: "/e-File system.png",
         },
     ];
 
