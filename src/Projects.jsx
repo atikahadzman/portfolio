@@ -133,7 +133,7 @@ export default function Projects() {
                 A full-stack web-based file management and tracking system using FastAPI for backend services and React with TailwindCSS and TypeScript for the frontend, 
                 with token-based as authentication. 
                 <br/>Leveraged AI-assisted development tools to accelerate implementation, improve development efficiency, 
-                and debugging and code refinement in Linux (WSL)."
+                and debugging and code refinement in Linux (WSL).
             </>
         },
     ];
