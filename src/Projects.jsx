@@ -125,11 +125,12 @@ export default function Projects() {
                     <div className="rounded-md px-2 py-1 text-xs font-semibold bg-rose-400 text-rose-900">React</div>
                     <div className="rounded-md px-2 py-1 text-xs font-semibold bg-fuchsia-400 text-fuchsia-900">TailwindCSS</div>
                     <div className="rounded-md px-2 py-1 text-xs font-semibold bg-sky-400 text-sky-900">MySQL</div>
+                    <div className="rounded-md px-2 py-1 text-xs font-semibold bg-lime-400 text-lime-900">TypeScript</div>
                 </>
             ),
             content: 
             <>
-                A full-stack web-based file management and tracking system using FastAPI for backend services and React.js with TailwindCSS for the frontend, 
+                A full-stack web-based file management and tracking system using FastAPI for backend services and React with TailwindCSS and TypeScript for the frontend, 
                 with token-based as authentication. 
                 <br/>Leveraged AI-assisted development tools to accelerate implementation, improve development efficiency, 
                 and debugging and code refinement in Linux (WSL)."
