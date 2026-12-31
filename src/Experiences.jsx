@@ -20,7 +20,7 @@ export default function Experiences() {
                     </h3>
 
                     <span className="flex items-center mb-4 font-mono">
-                        April 2021 <HiOutlineMinusSm size={24} color="#fff"/> present
+                        April 2021 <HiOutlineMinusSm size={24} color="#fff"/> Dec 2025
                     </span>
 
                     <div className="space-y-4 text-left">

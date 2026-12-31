@@ -25,7 +25,7 @@ export default function Banner() {
                 </h1>
 
                 <p className="font-mono text-white mb-6 mt-6 text-sm md:text-base pt-4">
-                    I've been wrangling code for 6+ years — mostly PHP (yes, by choice 🙃). I build web apps
+                    I've been wrangling code for 8+ years — mostly PHP (yes, by choice 🙃). I build web apps
                     that actually scale, REST APIs that don't REST too much, and somehow always manage to ship
                     on time even when the deadline was "yesterday". I've integrated enough third-party services
                     and payment gateways to know that their docs are always lying.
